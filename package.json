@@ -9,7 +9,7 @@
 		"lint:fix": "eslint --fix ."
 	},
 	"devDependencies": {
-		"@hyperupcall/scripts-nodejs": "0.15.1",
+		"@hyperupcall/scripts-nodejs": "0.17.0",
 		"@types/node": "^26.6.6",
 		"@types/yauzl": "^3.4.0",
 		"es-toolkit": "^1.53.2",
